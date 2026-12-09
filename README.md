@@ -22,4 +22,5 @@ Our idea is to provide a shared cloud space where students can:
 - Better organization of educational resources.
 - Improved collaboration and knowledge sharing among students.
 
+### Course Materials Organization
 - Course materials are organized by subject and academic year.
