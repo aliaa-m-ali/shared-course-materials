@@ -9,5 +9,5 @@
 
 ### Member 2
 - Name: Jassmin Moustafa MOhamed Ali
-- GitHub Username: [To be added]
-- Contribution: To be added.
+-GitHub Username: Jassmin139
+- Contribution: Created a separate project branch and contributed to documenting the Shared Course Materials project.
